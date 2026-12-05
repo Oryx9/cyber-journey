@@ -14,6 +14,7 @@ I'm learning cybersecurity from scratch, aiming for an entry-level SOC analyst r
 ## Write-ups
 
 ### Phase 1
+- [x] [TTL experiment](01-networking/ttl-experiment.md)
 - [ ] Wireshark: watching a web page load
 - [ ] My first small network in Packet Tracer
 - [ ] Failed-login counter script
